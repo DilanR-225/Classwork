@@ -1,0 +1,160 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #151515;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    background-color: #a71919;
+    border-bottom: 5px solid #d4af37;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+/* MAIN */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+h2 {
+    color: #d4af37;
+    text-align: center;
+}
+
+/* DEALS */
+.deals-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.deal-card {
+    width: 280px;
+    padding: 20px;
+    background-color: #252525;
+    border: 2px solid #d4af37;
+    border-radius: 12px;
+}
+
+.deal-card label {
+    color: #d4af37;
+    font-size: 23px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.deal-card p {
+    color: #d4af37;
+    font-size: 23px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* BUILD YOUR OWN */
+.build-container {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: #222;
+    border: 2px solid #a71919;
+    border-radius: 12px;
+}
+
+.build-container h3 {
+    color: #d4af37;
+}
+
+.build-container ul {
+    list-style: none;
+    padding: 0;
+}
+
+.build-container li {
+    background-color: #303030;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 7px;
+}
+
+.build-container li p {
+    display: inline;
+    float: right;
+    color: #d4af37;
+    font-weight: bold;
+}
+
+/* INPUTS */
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #c62828;
+    cursor: pointer;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px;
+    background-color: #333;
+    border: 1px solid #d4af37;
+    border-radius: 6px;
+    color: white;
+}
+
+input:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: #a71919;
+    color: white;
+    border: 2px solid #d4af37;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d4af37;
+    color: black;
+}
+
+/* FOOTER */
+footer {
+    background-color: #a71919;
+    border-top: 4px solid #d4af37;
+    padding: 25px;
+    text-align: center;
+}
+.deal-card label {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.deal-card:has(input:checked) {
+    border-color: #ff3333;
+    background-color: #38302a;
+}

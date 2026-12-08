@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Blue Hill Avenue Survey: For Bus Riders</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Blue Hill Avenue Survey for Bus Riders</h1>
+            <p>This survey aims to gather information that will be useful for improving the experience and safety on the Blue Hill Avenue. Please answer all questions with complete honesty; rest assured that your information will remain anonymous.</p>
+        </header>
+        <br>
+        <main>
+            <form action="" method="get">
+                <ol>
+                    <li>
+                        <p>Do you often use the public bus?</p>
+
+                        <label>
+                            <input type="radio" name="answer" value="yes">
+                            Yes
+                        </label>
+                        <label>
+                            <input type="radio" name="answer" value="no">
+                            No
+                        </label>
+                    </li>
+                    <li>
+                        <label for="question_#1">If yes, what do you use it for?</label>
+                        <textarea id="question_#1"></textarea>
+                    </li>
+                    <li>
+                        <label for="question_#3">How would you describe your experience on the bus when you pass through Blue Hill Avenue?</label>
+                        <br>
+                        <textarea id="question_#3"></textarea>
+                    </li>
+                    <li>
+                        <label for="question_#4">Have you ever had a bad experience on board a bus or while waiting for one?</label>
+                        <br>
+                        <textarea id="question_#4"></textarea>
+                    </li>
+                    <li>
+                        <label for="question_#5">What would you say is a positive aspect of your trip along blue hill avenue?</label>
+                        <br>
+                        <textarea id="question_#5"></textarea>
+                    </li>
+                    <li>
+                        <label for="question_#6">What would you say is a negative aspect of your trip along blue hill avenue?</label>
+                        <br>
+                        <textarea id="question_#6"></textarea>
+                    </li>
+                    <li>
+                        <p>Do you think Blue Hill Avenue should have a reconstruction?</p>
+                        <label>
+                            <input type="radio" name="answer" value="yes">
+                            Yes
+                        </label>
+                        <label>
+                            <input type="radio" name="answer" value="No">
+                            No
+                        </label>
+                    </li>
+                    <li>
+                        <label for="question_#8">Why?</label>
+                        <textarea id="question_#8"></textarea>
+                    </li>
+                    <li>
+                        <label for="question_#9">If you had the power to change something about your bus route along Blue Hill Avenue, what would it be, and why?</label>
+                        <br>
+                        <textarea id="question_#9"></textarea>
+                    </li>
+                    <li>
+                        <label for="question_11">Lastly, from 1 to 10, what is your current rating of Blue Hill Avenue?</label>
+
+                        <div class="range-container">
+                            <input
+                                    type="range"
+                                    id="question_11"
+                                    name="question_11"
+                                    min="1"
+                                    max="10"
+                                    value="5"
+                                    oninput="this.nextElementSibling.value = this.value"
+
+                            >
+                            <output>5</output>
+
+                        </div>
+                    </li>
+                </ol>
+
+                <button>Submit</button>
+            </form>
+
+        </main>
+        <footer>
+            &copy; 2026 Dilan Sandoval Valdez.
+        </footer>
+    </body>
+</html>

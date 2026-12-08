@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Menu</title>
+        <link rel="stylesheet" href="menu.css">
+    </head>
+    <body>
+        <header>
+            <h1>Mc Pato Restaurant Menu</h1>
+            <p>Welcome to Mc Pato's Restaurant where every penny counts</p>
+            <p>Please choose your food</p>
+        </header>
+
+        <main>
+            <section>
+                <form action="" method="get">
+
+                    <h2>Mc Pato Deals: Easy Peasy</h2>
+
+                    <div class="deals-container">
+
+                        <div class="deal-card">
+                            <label for="breakfast">
+                                <input type="radio" id="breakfast" name="deal" value="breakfast" required>
+                                <h3>Breakfast</h3>
+                                <ul>
+                                    <li>Pancakes</li>
+                                    <li>Hot chocolate or Coffee</li>
+                                    <li>Eggs</li>
+                                    <li>Bacon</li>
+                                </ul>
+                                <p>$7</p>
+                            </label>
+                        </div>
+
+                        <div class="deal-card">
+                            <label for="lunch">
+                                <input type="radio" id="lunch" name="deal" value="lunch">
+                                <ul>
+                                    <li>White Rice with Beans</li>
+                                    <li>Coca-Cola</li>
+                                    <li>Meat</li>
+                                    <li>Fried Plantain</li>
+                                </ul>
+                                <p>$14</p>
+                            </label>
+
+                        </div>
+
+                        <div class="deal-card">
+                            <label for="dinner">
+                                <input type="radio" id="dinner" name="deal" value="dinner">
+                                <ul>
+                                    <li>Hamburger</li>
+                                    <li>Coca-Cola or Hot Chocolate</li>
+                                    <li>Fries</li>
+                                    <li>Chicken Nuggets</li>
+                                </ul>
+                                <p>$14</p>
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <div class="build-container">
+
+                        <h2>Build your own</h2>
+
+                        <h3>The main:</h3>
+
+                        <ul>
+
+                            <li>
+                                <label for="pancakes">Pancakes</label>
+                                <input type="checkbox" id="pancakes" name="pancakes" value="true">
+                                <p>$7</p>
+                            </li>
+                            <li>
+                                <label for="sandwich">Sandwich</label>
+                                <input type="checkbox" id="sandwich" name="sandwich" value="true">
+                                <p>$5</p>
+                            </li>
+                            <li>
+                                <label for="hamburger">Hamburger</label>
+                                <input type="checkbox" id="hamburger" name="hamburger" value="true">
+                                <p>$10</p>
+                            </li>
+                            <li>
+                                <label for="rice">Rice</label>
+                                <input type="checkbox" id="rice" name="rice" value="true">
+                                <p>$5</p>
+                            </li>
+                            <li>
+                                <label for="spaghetti">Spaghetti</label>
+                                <input type="checkbox" id="spaghetti" name="spaghetti" value="true">
+                                <p>$7</p>
+                            </li>
+                        </ul>
+
+                        <br>
+
+                        <h3>To go with</h3>
+
+                        <ul>
+                            <li>
+                                <label for="eggs">Eggs</label>
+                                <input type="checkbox" id="eggs" name="eggs">
+                                <p>$2</p>
+                            </li>
+                            <li>
+                                <label for="bacon">Bacon</label>
+                                <input type="checkbox" id="bacon" name="bacon">
+                                <p>$3</p>
+                            </li>
+                            <li>
+                                <label for="banana">Banana</label>
+                                <input type="checkbox" id="banana" name="banana">
+                                <p>$1</p>
+                            </li>
+                            <li>
+                                <label for="fries">Fries</label>
+                                <input type="checkbox" id="fries" name="fries">
+                                <p>$2</p>
+                            </li>
+                            <li>
+                                <label for="chicken-nuggets">Chicken Nuggets</label>
+                                <input type="checkbox" id="chicken-nuggets" name="chicken-nuggets">
+                                <p>$2</p>
+                            </li>
+                        </ul>
+
+                        <br>
+
+                        <h3>Drinks</h3>
+
+                        <ul>
+                            <li>
+                                <label for="coca-cola">Coca-Cola</label>
+                                <input type="checkbox" id="coca-cola" name="coca-cola">
+                                <p>$2</p>
+                            </li>
+                            <li>
+                                <label for="sprite">Sprite</label>
+                                <input type="checkbox" id="sprite" name="sprite">
+                                <p>$2</p>
+                            </li>
+                            <li>
+                                <label for="lemonade">lemonade</label>
+                                <input type="checkbox" id="lemonade" name="lemonade">
+                                <p>$5</p>
+                            </li>
+                            <li>
+                                <label for="hot-chocolate">Hot Chocolate</label>
+                                <input type="checkbox" id="hot-chocolate" name="hot-chocolate">
+                                <p>$4</p>
+                            </li>
+                            <li>
+
+                                <label for="coffee">Coffee</label>
+                                <input type="checkbox" id="coffee" name="coffee">
+                                <p>$3</p>
+                            </li>
+
+                        </ul>
+
+                        <h3>Place your order</h3>
+
+                        <label for="pick-up">Pick Up</label>
+                        <input type="radio" id="pick-up" name="delivery-method" value="pick-up" required>
+
+                        <label for="delivery">Delivery</label>
+                        <input type="radio" id="delivery" name="delivery-method" value="delivery" disabled>
+
+                        <br>
+                        <br>
+
+                        <label for="name">Your Full Name:</label>
+                        <input type="text" id="name" name="name" required>
+
+                        <label for="phone">Your Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required>
+
+                        <label for="email">Your Email (optional):</label>
+                        <input type="email" id="email" name="email">
+
+                        <br>
+
+                        <button>Pay</button>
+                    </div>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 Dilan Sandoval Valdez.
+        </footer>
+    </body>
+</html>

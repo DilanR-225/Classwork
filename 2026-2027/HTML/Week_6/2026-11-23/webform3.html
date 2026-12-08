@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <title>Form</title>
+    </head>
+    <body>
+        <header>
+
+        </header>
+        <main>
+            <form action="process_blog.py" method="get">
+                <label for="week_description">
+                    How was your week?
+                </label>
+                <input id="week_description" type="text" name="week_description" list="week-description">
+                <br>
+                <datalist id="week-description">
+                    <option value="Great"></option>
+                    <option value="Good"></option>
+                    <option value="Boring"></option>
+                    <option value="Bad"></option>
+                    <option value="Annoying"></option>
+                    <option value="Sad"></option>
+                    <option value="Whatever"></option>
+                </datalist>
+                <label>
+                    Description
+                </label>
+                <input type="text" list="week-description" name="feelings">
+                <textarea></textarea>
+            </form>
+        </main>
+        <footer>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Dream Job Application</title>
+        <link rel="stylesheet" href="job_application.css">
+    </head>
+
+    <body>
+
+    <header>
+        <h1>Dream Job Application</h1>
+        <p>Welcome to the application of your dream job</p>
+        <p>Please complete this form and answer all the questions</p>
+    </header>
+
+    <main>
+        <form action="" method="get">
+            <h2>Applicant Information</h2>
+            <label for="first-name">First Name:</label>
+            <input type="text" id="first-name" name="first-name" required>
+
+            <br>
+
+            <label for="last-name">Last Name:</label>
+            <input type="text" id="last-name" name="last-name" required>
+
+            <br>
+
+            <label for="email-address">Email Address:</label>
+            <input type="email" id="email-address" name="email-address" required>
+
+            <br>
+
+            <label for="phone-number">Phone Number:</label>
+            <input type="tel" id="phone-number" name="phone-number" placeholder="+1 (857) 693-2404" required>
+
+            <br>
+
+            <label for="emergency-contact-name">Emergency Contact Name:</label>
+            <input type="text" id="emergency-contact-name" name="emergency-contact-name" required>
+
+            <br>
+
+            <label for="emergency-contact-phone">Emergency Contact Number:</label>
+            <input type="tel" id="emergency-contact-phone" name="emergency-contact-phone" placeholder="+1 (857) 693-2402" required>
+
+            <br>
+
+            <label for="emergency-contact-relationship">Relationship:</label>
+            <select id="emergency-contact-relationship" name="emergency-contact-relationship" required>
+                <option value="" selected disabled>Select Relationship</option>
+                <option value="mother">Mother</option>
+                <option value="father">Father</option>
+                <option value="grandmother">Grandmother</option>
+                <option value="grandfather">Grandfather</option>
+                <option value="brother">Brother</option>
+                <option value="sister">Sister</option>
+                <option value="friend">Friend</option>
+                <option value="other">Other</option>
+            </select>
+
+            <br>
+
+            <h2>Job Information</h2>
+            <label for="job-title">Job Title:</label>
+            <input type="text" id="job-title" name="job-title" required>
+
+            <br>
+
+            <label for="job-location">Job Location:</label>
+            <input type="text" id="job-location" name="job-location" required>
+
+            <br>
+
+            <label for="job-type">Job Type:</label>
+            <input type="text" id="job-type" name="job-type" required>
+
+            <br>
+
+            <label for="salary">Salary Expectation:</label>
+            <input type="number" id="salary" name="salary" step="any" placeholder="Enter your desired salary" required>
+
+            <br>
+
+            <label for="job-description">Job Description:</label>
+            <textarea id="job-description" name="job-description" required></textarea>
+
+            <br>
+            <br>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+
+    <footer>
+        &copy; 2026 Dilan Sandoval Valdez.
+    </footer>
+    </body>
+</html>

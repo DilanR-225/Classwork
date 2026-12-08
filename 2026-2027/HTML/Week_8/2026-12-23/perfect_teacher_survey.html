@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Best Teacher Web Form</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <header>
+            <h1>Best Teacher Form</h1>
+            <p>Please answer all the questions with complete honesty and personality, so that we can better identify what kind of person you are.</p>
+        </header>
+        <main>
+            <form action="process_survey.php" method="get">
+                <div id="step-sign-up">
+                    <h2>Sign Up</h2>
+
+                    <label for="first_name">First Name:</label>
+                    <input type="text" id="first_name" name="first_name" value="" required>
+
+                    <br>
+
+                    <label for="last_name">Last Name:</label>
+                    <input type="text" id="last_name" name="last_name" value="" required>
+
+                    <br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="name@gmail.com" value="" required>
+
+                    <br>
+
+                    <label for="phone_number">Phone Number:</label>
+                    <input type="tel" id="phone_number" name="phone_number" placeholder="(777) 123-4567" value="" required>
+
+                    <button type="button" id="next">Next</button>
+                </div>
+                <div id="step-questions" hidden>
+                    <h2>Questions</h2>
+
+                    <ol>
+                        <li>
+                            <label for="question_1">What is your full name?</label>
+                            <input type="text" id="question_1" name="full_name" value="">
+                        </li>
+                        <li>
+                            <p id="question_2">Do you have a nickname?</p>
+
+                            <label for="nickname_yes">Yes</label>
+                            <input type="radio" id="nickname_yes" name="has_nickname" value="yes">
+                            <label for="nickname_no">No</label>
+                            <input type="radio" id="nickname_no" name="has_nickname" value="no">
+
+                            <div id="nickname_field" hidden>
+                                <label for="nickname">What is your nickname?</label>
+                                <input type="text" id="nickname" name="nickname" value="">
+                            </div>
+                        </li>
+                        <li>
+                            <label for="question_3">How old are you?</label>
+                            <input type="number" id="question_3" name="age">
+                        </li>
+                        <li>
+                            <p>Do you have any children?</p>
+
+                            <label for="children_yes">Yes</label>
+                            <input type="radio" id="children_yes" name="has_children" value="yes">
+                            <label for="children_no">No</label>
+                            <input type="radio" id="children_no" name="has_children" value="no">
+
+                            <div id="children_field" hidden>
+                                <label for="children">How many?</label>
+                                <input type="number" id="children" name="children_count" value="" min="1">
+                            </div>
+                        </li>
+                        <li>
+                            <label for="question_4">Why you become a teacher?</label>
+                            <textarea id="question_4" name="why_teacher"></textarea>
+                        </li>
+                        <li>
+                            <label for="question_5">What subject do you specialize in?</label>
+                            <input type="text" id="question_5" name="subject" value="">
+                        </li>
+                        <li>
+                            <p id="question_6">Who do you prefer to work with?</p>
+                            <label for="kids">Kids</label>
+                            <input type="checkbox" id="kids" name="work_with[]" value="kids">
+
+                            <label for="teenagers">Teenagers</label>
+                            <input type="checkbox" id="teenagers" name="work_with[]" value="teenagers">
+
+                            <label for="adults">Adults</label>
+                            <input type="checkbox" id="adults" name="work_with[]" value="adults">
+
+                            <label for="none">None</label>
+                            <input type="checkbox" id="none" name="work_with[]" value="none">
+
+                            <br>
+
+                            <label for="why">Why?</label>
+                            <textarea id="why" name="work_with_why"></textarea>
+                        </li>
+                        <li>
+                            <label for="question_8">What do you do in your day-to-day life?</label>
+                            <textarea id="question_8" name="daily_life"></textarea>
+                        </li>
+                        <li>
+                            <p id="question_9">Do you have any hobbies or hidden talents?</p>
+
+                            <label for="question_9_yes">Yes</label>
+                            <input type="radio" id="question_9_yes" name="hobbies_talents" value="yes">
+
+                            <label for="question_9_no">No</label>
+                            <input type="radio" id="question_9_no" name="hobbies_talents" value="no">
+
+                            <div id="question_9_field" hidden>
+                                <label for="answer_9">Which is it?</label>
+                                <textarea id="answer_9" name="hobbies_details"></textarea>
+                            </div>
+                        </li>
+                        <li>
+                            <label for="question_10">Why should we choose you as the best teacher?</label>
+                            <textarea id="question_10" name="best_teacher_reason"></textarea>
+                        </li>
+                    </ol>
+
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </main>
+        <footer>
+            &copy; 2026 Dilan Sandoval Valdez.
+        </footer>
+
+        <script>
+            // cambio de pagina
+            const nextBtn = document.getElementById("next");
+            const stepSignUp = document.getElementById("step-sign-up");
+            const stepQuestions = document.getElementById("step-questions");
+
+            nextBtn.addEventListener("click", () => {
+                const inputs = stepSignUp.querySelectorAll("input");
+                for (const input of inputs) {
+                    if (!input.reportValidity()) {
+                        return;
+                    }
+                }
+                stepSignUp.hidden = true;
+                stepQuestions.hidden = false;
+            });
+
+            // nickname
+            const radioYes = document.getElementById("nickname_yes");
+            const radioNo = document.getElementById("nickname_no");
+            const nicknameField = document.getElementById("nickname_field");
+            const nicknameInput = document.getElementById("nickname");
+
+            radioYes.addEventListener("change", () => {
+                nicknameField.hidden = false;
+                nicknameInput.required = true;
+            });
+
+            radioNo.addEventListener("change", () => {
+                nicknameField.hidden = true;
+                nicknameInput.required = false;
+                nicknameInput.value = "";
+            });
+
+            // children
+            const childrenYes = document.getElementById("children_yes");
+            const childrenNo = document.getElementById("children_no");
+            const childrenField = document.getElementById("children_field");
+            const childrenInput = document.getElementById("children");
+
+            childrenYes.addEventListener("change", () => {
+                childrenField.hidden = false;
+                childrenInput.required = true;
+            });
+
+            childrenNo.addEventListener("change", () => {
+                childrenField.hidden = true;
+                childrenInput.required = false;
+                childrenInput.value = "";
+            });
+
+            // pregunta 9
+            const q9Yes = document.getElementById("question_9_yes");
+            const q9No = document.getElementById("question_9_no");
+            const q9Field = document.getElementById("question_9_field");
+            const q9Input = document.getElementById("answer_9");
+
+            q9Yes.addEventListener("change", () => {
+                q9Field.hidden = false;
+                q9Input.required = true;
+            });
+
+            q9No.addEventListener("change", () => {
+                q9Field.hidden = true;
+                q9Input.required = false;
+                q9Input.value = "";
+            });
+        </script>
+    </body>
+</html>
